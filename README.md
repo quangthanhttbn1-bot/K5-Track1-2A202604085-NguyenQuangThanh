@@ -1,4 +1,4 @@
-# K5 Track 1 · 2604085 · Nguyen Quang Thanh
+# K5 Track 1 · 2A202604085 · Nguyen Quang Thanh
 
 Lab Ngày 16: **Teardown sản phẩm AI, lớp bọc mỏng hay dày?** Sản phẩm chọn: **Harvey**, nền tảng AI cho ngành luật.
 
